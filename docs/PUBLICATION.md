@@ -35,11 +35,11 @@ Then $R_n(K)=\prod_i c_{d_i}\le\beta^n$, with equality exactly when every factor
 
 The scalar formula, multiplicativity, affine invariance, and exponential growth using dimension-10 blocks already occur in OpenAI's manuscript and are credited to that work and its sources. This note proves the unique maximizing integer dimension 13 and thereby determines the optimal uniform exponential envelope and its simplex-product equality case. It does not claim to introduce the product geometry.
 
-**Further checked numerical claim.** Among products with a fixed number of factors, a fixed total dimension, and every dimension at least 2, any maximizer has all factor dimensions differing by at most 1. Absorbing a segment factor into any positive-dimensional simplex strictly increases the product: $c_1c_d<c_{d+1}$ for $d\ge1$. Strict discrete concavity starts at dimension 2; indeed $c_1c_3=c_2^2$.
+**Further checked numerical claim.** Among products with a fixed number of factors, a fixed total dimension, and every dimension at least 2, any maximizer has all factor dimensions differing by at most 1. Absorbing a segment factor into any positive-dimensional simplex strictly increases the product: $c_1c_d\lt c_{d+1}$ for $d\ge1$. Strict discrete concavity starts at dimension 2; indeed $c_1c_3=c_2^2$.
 
 ## Proof of the integer maximum
 
-Write $a_d=\log c_d$ and define, for $x>0$,
+Write $a_d=\log c_d$ and define, for $x\gt 0$,
 
 ```math
 g(x)=\log(x+2)+(x-1)\log(x+1)-x\log x.
@@ -51,17 +51,17 @@ The factorial recurrence gives $a_{d+1}-a_d=g(d)$. Differentiation yields
 g'(x)=\log\frac{x+1}{x}-\frac{x+3}{(x+1)(x+2)}.
 ```
 
-For $y>1$,
+For $y\gt 1$,
 
 ```math
-\log y<\frac{y-y^{-1}}2.
+\log y\lt \frac{y-y^{-1}}2.
 ```
 
-To prove this inequality, the difference $(y-y^{-1})/2-\log y$ vanishes at 1 and has derivative $(y-1)^2/(2y^2)>0$ for $y>1$. Substituting $y=(x+1)/x$ gives, for $x\ge2$,
+To prove this inequality, the difference $(y-y^{-1})/2-\log y$ vanishes at 1 and has derivative $(y-1)^2/(2y^2)\gt 0$ for $y\gt 1$. Substituting $y=(x+1)/x$ gives, for $x\ge2$,
 
 ```math
 \log\frac{x+1}{x}
- <\frac{2x+1}{2x(x+1)}
+ \lt \frac{2x+1}{2x(x+1)}
  \le\frac{x+3}{(x+1)(x+2)}.
 ```
 
@@ -77,13 +77,13 @@ The exact identity
 H_{d+1}-H_d=(d+1)(g(d+1)-g(d))
 ```
 
-shows that $H_d$ is strictly decreasing for $d\ge2$. The initial values satisfy $H_1=H_2=\log(3/2)>0$. The two exact rational comparisons
+shows that $H_d$ is strictly decreasing for $d\ge2$. The initial values satisfy $H_1=H_2=\log(3/2)\gt 0$. The two exact rational comparisons
 
 ```math
-c_{12}^{13}<c_{13}^{12},\qquad c_{14}^{13}<c_{13}^{14}
+c_{12}^{13}\lt c_{13}^{12},\qquad c_{14}^{13}\lt c_{13}^{14}
 ```
 
-give $H_{12}>0$ and $H_{13}<0$. Hence $H_d>0$ for $1\le d<13$, and $H_d<0$ for $d\ge13$. Since
+give $H_{12}\gt 0$ and $H_{13}\lt 0$. Hence $H_d\gt 0$ for $1\le d\lt 13$, and $H_d\lt 0$ for $d\ge13$. Since
 
 ```math
 \frac{a_{d+1}}{d+1}-\frac{a_d}{d}=\frac{H_d}{d(d+1)},
@@ -91,7 +91,7 @@ give $H_{12}>0$ and $H_{13}<0$. Hence $H_d>0$ for $1\le d<13$, and $H_d<0$ for $
 
 the logarithmic density increases strictly to dimension 13 and decreases strictly thereafter. Exponentiation proves Theorem 1. Multiplying the inequalities $c_d\le\beta^d$ proves the product bound; positivity makes it strict if any factor has dimension other than 13. This is an infinite proof, not a bounded numerical scan.
 
-For balancing, $g(d+1)<g(d)$ establishes strict discrete concavity of $a_d$ for $d\ge2$. If $p\ge q+2$ and $q\ge2$, replacing $(p,q)$ with $(p-1,q+1)$ preserves total dimension and factor count and strictly increases the product. A maximizing list must therefore be balanced. The segment-merging inequality follows from the exact successor formula and Bernoulli's inequality.
+For balancing, $g(d+1)\lt g(d)$ establishes strict discrete concavity of $a_d$ for $d\ge2$. If $p\ge q+2$ and $q\ge2$, replacing $(p,q)$ with $(p-1,q+1)$ preserves total dimension and factor count and strictly increases the product. A maximizing list must therefore be balanced. The segment-merging inequality follows from the exact successor formula and Bernoulli's inequality.
 
 ## Formal certificate and scope
 
