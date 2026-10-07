@@ -1,0 +1,282 @@
+[
+  {
+    "path": "OAI/Geometry/ProjectionVolume/AffineBrightness.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/AffineBrightness.lean",
+    "git_blob_sha1": "a3400ae655c3220fae38ad4ab6dcb1d8c81995ec",
+    "sha256": "f4e27be2c80b49d264ef1181042aa86e6722060cf20389f4a43735287f0c539a",
+    "bytes": 9159,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/AffineBrightness.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/AffineCovariance.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/AffineCovariance.lean",
+    "git_blob_sha1": "38f05269dda6a11df8e3eb770dd1bc2f29fc5462",
+    "sha256": "23eda2faf6368f4f56a5021eccba7c801653add12c2777791e93500b9af4287a",
+    "bytes": 3800,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/AffineCovariance.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/Basic.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/Basic.lean",
+    "git_blob_sha1": "ce4f24062457103132800a7fbd3c9b3b99a704e9",
+    "sha256": "241fadb593edf602f91235669f16893fba0f13a98e405dbaf05203d9f7b71347",
+    "bytes": 781,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/Basic.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/Brightness.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/Brightness.lean",
+    "git_blob_sha1": "3a58706db77df6fff73e16380d4276548969ad28",
+    "sha256": "91d5a0e29a5114b113251847b3bf889e158132e328b940c1cabf6b542712b794",
+    "bytes": 5688,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/Brightness.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/EuclideanVolume.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/EuclideanVolume.lean",
+    "git_blob_sha1": "c5c9f26b9b96bf33e8d3b1d6acf8ad5f58c16ebf",
+    "sha256": "825cbc4d3dc932ef13dd5fa6e52b8c4b6ae0243bdee6b75471b25f6c7144e5cf",
+    "bytes": 1491,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/EuclideanVolume.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/Extrusion.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/Extrusion.lean",
+    "git_blob_sha1": "b94cf14b550e40095b2299404b00a0e94277c082",
+    "sha256": "d1a0a91bd47210ddfad817961c3574df4304640d0e760936014a25307f48ab48",
+    "bytes": 8500,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/Extrusion.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/FacetAreas.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/FacetAreas.lean",
+    "git_blob_sha1": "2c66de36373737409329621875557bd936e649a8",
+    "sha256": "764f0bb47ef38c2156d7c6f939b76b6b923a45d0d43322f4819a3d2c57163295",
+    "bytes": 6943,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/FacetAreas.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/GeneralProduct.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/GeneralProduct.lean",
+    "git_blob_sha1": "117f81e551605c8692da722311b60c6d3bc52ffb",
+    "sha256": "80632ffd7057c6b0b3ca9058bf370fbb88fb1074e7153d6bd38bab4a1d430b1e",
+    "bytes": 3810,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/GeneralProduct.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/Model.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/Model.lean",
+    "git_blob_sha1": "89078d486b83bfdf754a99bd09937e7a18ede50d",
+    "sha256": "c717082885d43f9fe055a0954f8dbcc81cf2aed7cf167cdfbf5dc27f32440354",
+    "bytes": 1519,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/Model.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/PolytopeCauchy.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/PolytopeCauchy.lean",
+    "git_blob_sha1": "8b51db9f95b4fd2566c389c04760ea32355563a6",
+    "sha256": "4a2403aeb747812344436bf9f2982a8ec4c2719cbdc908e110dce6679c6219ae",
+    "bytes": 4480,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/PolytopeCauchy.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/PolytopeDefinitions.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/PolytopeDefinitions.lean",
+    "git_blob_sha1": "b6d71e1ce3ccd612f7a2f654fc09b301f3261607",
+    "sha256": "b91f97bbb81b8c48467865e1f5ab8be0e8d33c205528bebf34aa9c58fbf1498f",
+    "bytes": 1260,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/PolytopeDefinitions.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/PolytopeFront.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/PolytopeFront.lean",
+    "git_blob_sha1": "f4c76aa37fc82014da3978748e8348ac87c8f68c",
+    "sha256": "499b070aa156e6a212db41954d3de30d25ad5e0778e387784169cff0c7b8cfb0",
+    "bytes": 11025,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/PolytopeFront.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProductArea.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProductArea.lean",
+    "git_blob_sha1": "7de0695decd6ce4a8b18669abddfe666d3eb0d98",
+    "sha256": "894a87751b74a74a0cd52e06660adb9fa3b27a2263cf73afb3aad1da3e22754c",
+    "bytes": 5659,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProductArea.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProductDefinition.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProductDefinition.lean",
+    "git_blob_sha1": "d84708ff652ef8127661ec74f2bc1ca2a9e7084a",
+    "sha256": "7903e48cfd9b82cb9db284fc6541d15dcca5e59726064d310fc7f2180a1e8732",
+    "bytes": 374,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProductDefinition.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProductFacetAreas.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProductFacetAreas.lean",
+    "git_blob_sha1": "6213466e27f1d8568837142857919ee8dd52b7f3",
+    "sha256": "cfdaff0dfb08c157c26d328cb509abca889ae8ad06ba34383f1903916498aa0b",
+    "bytes": 11975,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProductFacetAreas.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProductPolytope.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProductPolytope.lean",
+    "git_blob_sha1": "4ad94693967c57e990b040cf79ce7092b4824043",
+    "sha256": "f00198c5bc458b6e085ad5cd2e1f5f0c8671996aea4569ee3c9abfc13ad2a35e",
+    "bytes": 8217,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProductPolytope.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProductProjection.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProductProjection.lean",
+    "git_blob_sha1": "9365fb798a6fc3ccb398c65c78241a11a1e990d5",
+    "sha256": "b3a2450246c525e94b0496d7e92c05cd233eef48af2519eb3db3c83d5b5404d7",
+    "bytes": 12759,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProductProjection.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProductReconstruction.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProductReconstruction.lean",
+    "git_blob_sha1": "081ae117de5b1274e96849683783c06ef91e5487",
+    "sha256": "fe1e9ea74c136060357541fbcdcb84e7be6ef535b7c2f98fd2c24382f3c5cca2",
+    "bytes": 4013,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProductReconstruction.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProductVolume.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProductVolume.lean",
+    "git_blob_sha1": "0363350a83b86efa31a1115256bd2acbe1c62d4a",
+    "sha256": "5eebc6e8d526cb264ec73eac8bfcae121e83bbfcb38b7ffd66f8ee2de32df488",
+    "bytes": 1707,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProductVolume.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProductVolumeGeneral.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProductVolumeGeneral.lean",
+    "git_blob_sha1": "2f3cbe1016cd816d5ec53469594508440f9f0167",
+    "sha256": "e7baa59fb752547cbd238fe05e44255b5dc9c73b9855d4279da08fe0c46caa6b",
+    "bytes": 2394,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProductVolumeGeneral.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProjectionCoefficients.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProjectionCoefficients.lean",
+    "git_blob_sha1": "76a1c5253f4c0d5b5266647c9685effec03aa1d6",
+    "sha256": "7b6904f5872b706ed86e1add6b1950b2e4f712afcb8b0a277a828e5c34b4449d",
+    "bytes": 1464,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProjectionCoefficients.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProjectionJacobian.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProjectionJacobian.lean",
+    "git_blob_sha1": "d23151057fb81074e9b0cbf00f270e3211d1630b",
+    "sha256": "d54197dcda91f2180721655dd98ad8442efbd001aa2c798a6fee404392eea654",
+    "bytes": 7537,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProjectionJacobian.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/ProjectionReconstruction.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/ProjectionReconstruction.lean",
+    "git_blob_sha1": "6d27c8d9e6b1192ce29f5c8269776fa9dea02860",
+    "sha256": "66c992dfde4e43b27caee264da51be8e36460c0eecce91c7f170905cb18b7bda",
+    "bytes": 493,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/ProjectionReconstruction.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SimplexAffine.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SimplexAffine.lean",
+    "git_blob_sha1": "c5fe489161aebe5017ec24d95edd4da6571fc266",
+    "sha256": "96021c27781b6bac05ca02387b18a24aba3ce894260225fea3a7241762ec33ae",
+    "bytes": 3086,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SimplexAffine.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SimplexBrightness.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SimplexBrightness.lean",
+    "git_blob_sha1": "c7c57f70d86fd2f2aece8e1597f93d3d94247aa4",
+    "sha256": "c54e741c1837a13b836d258393293772165b94a64c29dd5b0eea091ad8fff4b3",
+    "bytes": 2817,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SimplexBrightness.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SimplexCoordinates.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SimplexCoordinates.lean",
+    "git_blob_sha1": "0164dfa0b977eba874a27d226f76909581535a51",
+    "sha256": "e469b933136e6248e1b56f7287465da835aa43346da2675d10f0e69aaa3176f4",
+    "bytes": 1948,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SimplexCoordinates.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SimplexGeometry.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SimplexGeometry.lean",
+    "git_blob_sha1": "2e555521e93008a34c92638ae294983072d96011",
+    "sha256": "0cdd149bc30bad45f2b234b1c2a9e84656aac2bd1c75c3871e2993ebffa3f635",
+    "bytes": 3197,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SimplexGeometry.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SimplexNormals.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SimplexNormals.lean",
+    "git_blob_sha1": "30c65998348ea8f18242931602d7d7c5222ed2e5",
+    "sha256": "99398aebc333de7e8c98fd8cb437c2724e4bb9d0d58edd626e4aac03acf51968",
+    "bytes": 2349,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SimplexNormals.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SimplexPolytope.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SimplexPolytope.lean",
+    "git_blob_sha1": "a97280b7adb7d91d252f8253f0f272e7b54386fe",
+    "sha256": "22ad9e3a2ed6c3c99e21f6971b4e6defd94bb0955ee241778b7645acdf2cf873",
+    "bytes": 3312,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SimplexPolytope.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SimplexProjection.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SimplexProjection.lean",
+    "git_blob_sha1": "cd2313012b7fba03908f71452423858b7686e8db",
+    "sha256": "4f68cab5612c9b960bd360440d6bb1c49c3888b65ea1450ca42b6293cca06ffa",
+    "bytes": 14440,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SimplexProjection.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SimplexValue.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SimplexValue.lean",
+    "git_blob_sha1": "f9714c73f0df0318306f25dd3c17efbfdbcccb05",
+    "sha256": "726683d31a5db80b6a39289247012255bb1c56749c07beb4f0f149a074e6e50a",
+    "bytes": 1539,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SimplexValue.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SimplexVolume.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SimplexVolume.lean",
+    "git_blob_sha1": "5eb8629fe5df2841318101338a20b8be74321718",
+    "sha256": "7247496dc44cbac79fe2d9e1a9bd5a49aec5d0566df245685f00ddc41e96d6ca",
+    "bytes": 6234,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SimplexVolume.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SimplexZonotope.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SimplexZonotope.lean",
+    "git_blob_sha1": "d86e26472d5804b8373ee933f28c5784e2407ad0",
+    "sha256": "04dd64cc75edaab9500765a22336090586c58590f58336c451f1a7b49912af7e",
+    "bytes": 7392,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SimplexZonotope.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/SupportGeometry.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/SupportGeometry.lean",
+    "git_blob_sha1": "3c21b63bc4ab3149bd0739a43b2a0f0b2fc9f972",
+    "sha256": "43d01969b6eacc0285966acd0fe710d81c057df29c77b0ad29f20edb3a812297",
+    "bytes": 7410,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/SupportGeometry.lean"
+  },
+  {
+    "path": "OAI/Geometry/ProjectionVolume/Translation.lean",
+    "upstream_path": "lean/OAI/Geometry/ProjectionVolume/Translation.lean",
+    "git_blob_sha1": "47588820f72586e9c86a06e60e45122e88d47ad5",
+    "sha256": "d086f1693cbcf5ba048709d668095e9eded0175f9834fa20e1adbfeaafa8e855",
+    "bytes": 1259,
+    "source": "https://raw.githubusercontent.com/openai/math/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Geometry/ProjectionVolume/Translation.lean"
+  }
+]

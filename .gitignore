@@ -1,0 +1,17 @@
+**/.lake/
+**/.cache/
+.toolchains/
+local-check/
+node_modules/
+__pycache__/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.zip

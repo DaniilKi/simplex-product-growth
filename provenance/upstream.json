@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/openai/math",
+  "commit": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+  "commit_utc": "2026-10-06T21:58:50Z",
+  "root_tree": "a8e3481a92772ee311cdc9dd6409cd7b927a3fc1",
+  "license": "Apache-2.0",
+  "title": "A product counterexample to the simplex maximum for projection-body volume",
+  "author": "OpenAI",
+  "manuscript_date": "2026-09-24",
+  "pinned_manuscript": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-product-counterexample-to-the-simplex-maximum-for-projection-body-volume-September-24-2026/paper.pdf",
+  "pinned_citation_instructions": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-product-counterexample-to-the-simplex-maximum-for-projection-body-volume-September-24-2026/README.md",
+  "pinned_formalization_scope": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/088.md",
+  "catalogue_family_at_pinned_commit": "088",
+  "preserved_lean_namespace": "OAI.Paper092",
+  "copied_geometry_sources": 35,
+  "copied_geometry_sources_modified": false,
+  "copyright_and_attribution_notices": "All copied source bytes and headers retained; upstream license included."
+}

@@ -1,0 +1,90 @@
+Historical compiler-printed theorem types and geometric definitions, recovered losslessly to UTF-8.
+See ENCODING.md for the exact conversion and source-log hashes. Display evidence only, not a new proof run.
+
+Kiselev.Simplex.density_lt_thirteen : ∀ (d : ℕ), 0 < d → d ≠ 13 → Kiselev.Simplex.density d < Kiselev.Simplex.density 13
+Kiselev.Simplex.density_eq_thirteen_iff : ∀ (d : ℕ),
+  0 < d → (Kiselev.Simplex.density d = Kiselev.Simplex.density 13 ↔ d = 13)
+Kiselev.Simplex.root_le_beta : ∀ (d : ℕ), 0 < d → Kiselev.Simplex.simplexConstant d ^ (1 / ↑d) ≤ Kiselev.Simplex.beta
+Kiselev.Simplex.root_eq_beta_iff : ∀ (d : ℕ),
+  0 < d → (Kiselev.Simplex.simplexConstant d ^ (1 / ↑d) = Kiselev.Simplex.beta ↔ d = 13)
+Kiselev.Simplex.beta_le_of_uniform_bound : ∀ (b : ℝ),
+  0 < b → (∀ (d : ℕ), 0 < d → Kiselev.Simplex.simplexConstant d ≤ b ^ d) → Kiselev.Simplex.beta ≤ b
+Kiselev.Simplex.dimensionProduct_le_beta_pow : ∀ (dims : List ℕ),
+  (∀ d ∈ dims, 0 < d) →
+    Kiselev.Simplex.dimensionProduct Kiselev.Simplex.simplexConstant dims ≤ Kiselev.Simplex.beta ^ dims.sum
+Kiselev.Simplex.dimensionProduct_eq_beta_pow_iff : ∀ (dims : List ℕ),
+  (∀ d ∈ dims, 0 < d) →
+    (Kiselev.Simplex.dimensionProduct Kiselev.Simplex.simplexConstant dims = Kiselev.Simplex.beta ^ dims.sum ↔
+      ∀ d ∈ dims, d = 13)
+Kiselev.Simplex.segment_merge_strict : ∀ (d : ℕ),
+  1 ≤ d →
+    Kiselev.Simplex.simplexConstant 1 * Kiselev.Simplex.simplexConstant d < Kiselev.Simplex.simplexConstant (d + 1)
+Kiselev.Simplex.simplex_product_maximizer_balanced : ∀ (dims : List ℕ),
+  (∀ d ∈ dims, 2 ≤ d) →
+    (∀ (other : List ℕ),
+        other.length = dims.length →
+          other.sum = dims.sum →
+            (∀ d ∈ other, 2 ≤ d) →
+              Kiselev.Simplex.dimensionProduct Kiselev.Simplex.simplexConstant other ≤
+                Kiselev.Simplex.dimensionProduct Kiselev.Simplex.simplexConstant dims) →
+      ∀ p ∈ dims, ∀ q ∈ dims, p ≤ q + 1
+@Kiselev.Geometry.normalizedProjectionVolume_product_pos : ∀ {r s : ℕ},
+  0 < r →
+    0 < s →
+      ∀ {ι κ : Type} [inst : Fintype ι] [inst_1 : Fintype κ] (A : OAI.Paper092.HPolytope r ι)
+        (B : OAI.Paper092.HPolytope s κ),
+        OAI.Paper092.normalizedProjectionVolume (OAI.Paper092.cartesianBody A.body B.body) =
+          OAI.Paper092.normalizedProjectionVolume A.body * OAI.Paper092.normalizedProjectionVolume B.body
+@Kiselev.Geometry.SimplexProduct.normalizedProjectionVolume_eq_product : ∀ {n : ℕ}
+  (P : Kiselev.Geometry.SimplexProduct n),
+  OAI.Paper092.normalizedProjectionVolume P.body = (List.map Kiselev.Simplex.simplexConstant P.dimensions).prod
+@Kiselev.Geometry.SimplexProduct.normalizedProjectionVolume_le_beta_pow : ∀ {n : ℕ}
+  (P : Kiselev.Geometry.SimplexProduct n), OAI.Paper092.normalizedProjectionVolume P.body ≤ Kiselev.Simplex.beta ^ n
+@Kiselev.Geometry.SimplexProduct.normalizedProjectionVolume_eq_beta_pow_iff : ∀ {n : ℕ}
+  (P : Kiselev.Geometry.SimplexProduct n),
+  OAI.Paper092.normalizedProjectionVolume P.body = Kiselev.Simplex.beta ^ n ↔ ∀ d ∈ P.dimensions, d = 13
+@Kiselev.Geometry.SimplexProduct.affine_image_normalizedProjectionVolume_le_beta_pow : ∀ {n : ℕ}
+  (P : Kiselev.Geometry.SimplexProduct n) (L : OAI.Paper092.Euclidean n ≃ₗ[ℝ] OAI.Paper092.Euclidean n)
+  (v : OAI.Paper092.Euclidean n), OAI.Paper092.normalizedProjectionVolume (v +ᵥ ⇑L '' P.body) ≤ Kiselev.Simplex.beta ^ n
+@Kiselev.Geometry.SimplexProduct.affine_image_normalizedProjectionVolume_eq_beta_pow_iff : ∀ {n : ℕ}
+  (P : Kiselev.Geometry.SimplexProduct n) (L : OAI.Paper092.Euclidean n ≃ₗ[ℝ] OAI.Paper092.Euclidean n)
+  (v : OAI.Paper092.Euclidean n),
+  OAI.Paper092.normalizedProjectionVolume (v +ᵥ ⇑L '' P.body) = Kiselev.Simplex.beta ^ n ↔ ∀ d ∈ P.dimensions, d = 13
+Kiselev.Geometry.standardSimplex_thirteen_attains_bound : OAI.Paper092.normalizedProjectionVolume
+    (OAI.Paper092.standardSimplex 13) =
+  Kiselev.Simplex.beta ^ 13
+def OAI.Paper092.projectionVolume : {n : ℕ} → Set (OAI.Paper092.Euclidean n) → OAI.Paper092.Euclidean n → ENNReal :=
+fun {n} K u => MeasureTheory.volume (⇑(OAI.Paper092.normalHyperplane u).orthogonalProjectionOnto '' K)
+def OAI.Paper092.brightness : {n : ℕ} → Set (OAI.Paper092.Euclidean n) → OAI.Paper092.Euclidean n → ℝ :=
+fun {n} K u => ‖u‖ * (OAI.Paper092.projectionVolume K u).toReal
+def OAI.Paper092.projectionBody : {n : ℕ} → Set (OAI.Paper092.Euclidean n) → Set (OAI.Paper092.Euclidean n) :=
+fun {n} K => {y | ∀ (u : OAI.Paper092.Euclidean n), inner ℝ u y ≤ OAI.Paper092.brightness K u}
+def OAI.Paper092.normalizedProjectionVolume : {n : ℕ} → Set (OAI.Paper092.Euclidean n) → ℝ :=
+fun {n} K => (MeasureTheory.volume (OAI.Paper092.projectionBody K)).toReal / (MeasureTheory.volume K).toReal ^ (n - 1)
+def Kiselev.Simplex.simplexConstant : ℕ → ℝ :=
+fun d => (↑d + 1) * ↑d ^ d / ↑d.factorial
+def Kiselev.Simplex.beta : ℝ :=
+Kiselev.Simplex.simplexConstant 13 ^ (1 / 13)
+inductive Kiselev.Geometry.SimplexProduct : ℕ → Type
+number of parameters: 0
+constructors:
+Kiselev.Geometry.SimplexProduct.simplex : {d : ℕ} →
+  0 < d → Affine.Simplex ℝ (OAI.Paper092.Euclidean d) d → Kiselev.Geometry.SimplexProduct d
+Kiselev.Geometry.SimplexProduct.product : {r s : ℕ} →
+  Kiselev.Geometry.SimplexProduct r → Kiselev.Geometry.SimplexProduct s → Kiselev.Geometry.SimplexProduct (r + s)
+
+Additional compiler-printed statements
+Kiselev.Simplex.simplexConstant_pos : ∀ (d : ℕ), 0 < Kiselev.Simplex.simplexConstant d
+Kiselev.Simplex.logConstant_strict_concave : ∀ (d : ℕ),
+  2 ≤ d →
+    Kiselev.Simplex.logConstant (d + 2) - Kiselev.Simplex.logConstant (d + 1) <
+      Kiselev.Simplex.logConstant (d + 1) - Kiselev.Simplex.logConstant d
+Kiselev.Simplex.density_le_thirteen : ∀ (d : ℕ), 0 < d → Kiselev.Simplex.density d ≤ Kiselev.Simplex.density 13
+Kiselev.Simplex.constant_thirteen_eq_beta_pow : Kiselev.Simplex.simplexConstant 13 = Kiselev.Simplex.beta ^ 13
+@Kiselev.Geometry.SimplexProduct.affine_image_normalizedProjectionVolume_eq_product : ∀ {n : ℕ}
+  (P : Kiselev.Geometry.SimplexProduct n) (L : OAI.Paper092.Euclidean n ≃ₗ[ℝ] OAI.Paper092.Euclidean n)
+  (v : OAI.Paper092.Euclidean n),
+  OAI.Paper092.normalizedProjectionVolume (v +ᵥ ⇑L '' P.body) =
+    (List.map Kiselev.Simplex.simplexConstant P.dimensions).prod
+Kiselev.Geometry.segment_normalizedProjectionVolume : ∀ (s : Affine.Simplex ℝ (OAI.Paper092.Euclidean 1) 1),
+  OAI.Paper092.normalizedProjectionVolume ((convexHull ℝ) (Set.range s.points)) = 2

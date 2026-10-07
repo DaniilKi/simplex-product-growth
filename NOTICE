@@ -1,0 +1,26 @@
+Sharp exponential rate for products of simplices
+Project author: Daniil Kiselev, 2026.
+Authored extensions and documentation were developed with substantial AI assistance.
+See AI-ASSISTANCE.md. The authored material is distributed under Apache-2.0.
+
+The 35 files under formalization/OAI/Geometry/ProjectionVolume are unchanged
+copies from OpenAI/math commit adc7f1241b42e322a6451854ab7e4b4c146bf78a.
+The upstream Apache-2.0 license is included at LICENSE and formalization/OAI/LICENSE.
+Original source bytes, headers, and attribution are preserved.
+
+Base manuscript:
+OpenAI, A product counterexample to the simplex maximum for projection-body volume,
+September 24, 2026. The original manuscript citation is in UPSTREAM-CITATION.bib.
+The scalar simplex formula, product geometry, affine invariance, and previously
+known dimension-10 block construction are credited to that work and its sources.
+
+The addition is sharp scalar optimization at dimension 13 and its resulting
+simplex-product rate and equality case. The Kiselev Lean namespace is preserved
+only as a code identifier. No exhaustive priority verification is claimed.
+
+The upstream namespace OAI.Paper092 is retained verbatim. It is not the current
+catalogue number: the pinned catalogue identifies the projection family as 088.
+
+No copied upstream Lean source has been modified. New modules are separate
+authored additions. Any future changes to copied sources must retain upstream
+notices and carry a prominent modification notice as required by Apache-2.0.

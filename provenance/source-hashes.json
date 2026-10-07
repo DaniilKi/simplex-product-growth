@@ -1,0 +1,226 @@
+{
+  "lexicalOnly": true,
+  "checked": 44,
+  "files": [
+    {
+      "path": "formalization/Kiselev/Balance.lean",
+      "bytes": 11035,
+      "sha256": "2272bd91395c6d87c648447dbf78403b528ff18d391931d2f3e3280580442ed5"
+    },
+    {
+      "path": "formalization/Kiselev/Density.lean",
+      "bytes": 10805,
+      "sha256": "5d2d6e2b3229f0a4a49ba67cab30b8ebadbd85fc796ea507beac82cacd13018e"
+    },
+    {
+      "path": "formalization/Kiselev/ExactCertificates.lean",
+      "bytes": 1544,
+      "sha256": "eb8a0730005864df5ec06dc4a586d2cdebb46509257fc7a4b0b853d2a99fde9b"
+    },
+    {
+      "path": "formalization/Kiselev/GeometricBridge.lean",
+      "bytes": 10202,
+      "sha256": "eb7cda60a37c4ce0212349cc2e80beab92027544df4010ecbf33a5a0c382129d"
+    },
+    {
+      "path": "formalization/Kiselev/GeometricOptimization.lean",
+      "bytes": 2697,
+      "sha256": "71f34e1b9843fe7983745e14a2afb847adc4d305e87a329d6adf649b1a2b3832"
+    },
+    {
+      "path": "formalization/Kiselev/Optimization.lean",
+      "bytes": 5654,
+      "sha256": "80bafd519d33233f9e0e6b3bed583b64c57ec260b3d44d762e76d164e25fd09e"
+    },
+    {
+      "path": "formalization/Kiselev/SimplexConstants.lean",
+      "bytes": 1642,
+      "sha256": "6a89cb15066358d216ddab261a170122bbcbc26c7e903b328ff0f942ae48c512"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/AffineBrightness.lean",
+      "bytes": 9159,
+      "sha256": "f4e27be2c80b49d264ef1181042aa86e6722060cf20389f4a43735287f0c539a"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/AffineCovariance.lean",
+      "bytes": 3800,
+      "sha256": "23eda2faf6368f4f56a5021eccba7c801653add12c2777791e93500b9af4287a"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/Basic.lean",
+      "bytes": 781,
+      "sha256": "241fadb593edf602f91235669f16893fba0f13a98e405dbaf05203d9f7b71347"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/Brightness.lean",
+      "bytes": 5688,
+      "sha256": "91d5a0e29a5114b113251847b3bf889e158132e328b940c1cabf6b542712b794"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/EuclideanVolume.lean",
+      "bytes": 1491,
+      "sha256": "825cbc4d3dc932ef13dd5fa6e52b8c4b6ae0243bdee6b75471b25f6c7144e5cf"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/Extrusion.lean",
+      "bytes": 8500,
+      "sha256": "d1a0a91bd47210ddfad817961c3574df4304640d0e760936014a25307f48ab48"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/FacetAreas.lean",
+      "bytes": 6943,
+      "sha256": "764f0bb47ef38c2156d7c6f939b76b6b923a45d0d43322f4819a3d2c57163295"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/GeneralProduct.lean",
+      "bytes": 3810,
+      "sha256": "80632ffd7057c6b0b3ca9058bf370fbb88fb1074e7153d6bd38bab4a1d430b1e"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/Model.lean",
+      "bytes": 1519,
+      "sha256": "c717082885d43f9fe055a0954f8dbcc81cf2aed7cf167cdfbf5dc27f32440354"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/PolytopeCauchy.lean",
+      "bytes": 4480,
+      "sha256": "4a2403aeb747812344436bf9f2982a8ec4c2719cbdc908e110dce6679c6219ae"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/PolytopeDefinitions.lean",
+      "bytes": 1260,
+      "sha256": "b91f97bbb81b8c48467865e1f5ab8be0e8d33c205528bebf34aa9c58fbf1498f"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/PolytopeFront.lean",
+      "bytes": 11025,
+      "sha256": "499b070aa156e6a212db41954d3de30d25ad5e0778e387784169cff0c7b8cfb0"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProductArea.lean",
+      "bytes": 5659,
+      "sha256": "894a87751b74a74a0cd52e06660adb9fa3b27a2263cf73afb3aad1da3e22754c"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProductDefinition.lean",
+      "bytes": 374,
+      "sha256": "7903e48cfd9b82cb9db284fc6541d15dcca5e59726064d310fc7f2180a1e8732"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProductFacetAreas.lean",
+      "bytes": 11975,
+      "sha256": "cfdaff0dfb08c157c26d328cb509abca889ae8ad06ba34383f1903916498aa0b"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProductPolytope.lean",
+      "bytes": 8217,
+      "sha256": "f00198c5bc458b6e085ad5cd2e1f5f0c8671996aea4569ee3c9abfc13ad2a35e"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProductProjection.lean",
+      "bytes": 12759,
+      "sha256": "b3a2450246c525e94b0496d7e92c05cd233eef48af2519eb3db3c83d5b5404d7"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProductReconstruction.lean",
+      "bytes": 4013,
+      "sha256": "fe1e9ea74c136060357541fbcdcb84e7be6ef535b7c2f98fd2c24382f3c5cca2"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProductVolume.lean",
+      "bytes": 1707,
+      "sha256": "5eebc6e8d526cb264ec73eac8bfcae121e83bbfcb38b7ffd66f8ee2de32df488"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProductVolumeGeneral.lean",
+      "bytes": 2394,
+      "sha256": "e7baa59fb752547cbd238fe05e44255b5dc9c73b9855d4279da08fe0c46caa6b"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProjectionCoefficients.lean",
+      "bytes": 1464,
+      "sha256": "7b6904f5872b706ed86e1add6b1950b2e4f712afcb8b0a277a828e5c34b4449d"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProjectionJacobian.lean",
+      "bytes": 7537,
+      "sha256": "d54197dcda91f2180721655dd98ad8442efbd001aa2c798a6fee404392eea654"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/ProjectionReconstruction.lean",
+      "bytes": 493,
+      "sha256": "66c992dfde4e43b27caee264da51be8e36460c0eecce91c7f170905cb18b7bda"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SimplexAffine.lean",
+      "bytes": 3086,
+      "sha256": "96021c27781b6bac05ca02387b18a24aba3ce894260225fea3a7241762ec33ae"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SimplexBrightness.lean",
+      "bytes": 2817,
+      "sha256": "c54e741c1837a13b836d258393293772165b94a64c29dd5b0eea091ad8fff4b3"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SimplexCoordinates.lean",
+      "bytes": 1948,
+      "sha256": "e469b933136e6248e1b56f7287465da835aa43346da2675d10f0e69aaa3176f4"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SimplexGeometry.lean",
+      "bytes": 3197,
+      "sha256": "0cdd149bc30bad45f2b234b1c2a9e84656aac2bd1c75c3871e2993ebffa3f635"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SimplexNormals.lean",
+      "bytes": 2349,
+      "sha256": "99398aebc333de7e8c98fd8cb437c2724e4bb9d0d58edd626e4aac03acf51968"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SimplexPolytope.lean",
+      "bytes": 3312,
+      "sha256": "22ad9e3a2ed6c3c99e21f6971b4e6defd94bb0955ee241778b7645acdf2cf873"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SimplexProjection.lean",
+      "bytes": 14440,
+      "sha256": "4f68cab5612c9b960bd360440d6bb1c49c3888b65ea1450ca42b6293cca06ffa"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SimplexValue.lean",
+      "bytes": 1539,
+      "sha256": "726683d31a5db80b6a39289247012255bb1c56749c07beb4f0f149a074e6e50a"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SimplexVolume.lean",
+      "bytes": 6234,
+      "sha256": "7247496dc44cbac79fe2d9e1a9bd5a49aec5d0566df245685f00ddc41e96d6ca"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SimplexZonotope.lean",
+      "bytes": 7392,
+      "sha256": "04dd64cc75edaab9500765a22336090586c58590f58336c451f1a7b49912af7e"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/SupportGeometry.lean",
+      "bytes": 7410,
+      "sha256": "43d01969b6eacc0285966acd0fe710d81c057df29c77b0ad29f20edb3a812297"
+    },
+    {
+      "path": "formalization/OAI/Geometry/ProjectionVolume/Translation.lean",
+      "bytes": 1259,
+      "sha256": "d086f1693cbcf5ba048709d668095e9eded0175f9834fa20e1adbfeaafa8e855"
+    },
+    {
+      "path": "formalization/Kiselev.lean",
+      "bytes": 1940,
+      "sha256": "4391dfac9dcd3291a27e2ac790bc5a8ee517d4bc2e3e619161304c26242b1f2d"
+    },
+    {
+      "path": "formalization/ClaimInspection.lean",
+      "bytes": 1262,
+      "sha256": "1a6412364186c7f11dec920884215f61675e6bf053cf3efaf7e711612b1d8f14"
+    }
+  ]
+}

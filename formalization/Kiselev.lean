@@ -1,0 +1,33 @@
+import Kiselev.Optimization
+import Kiselev.ExactCertificates
+import Kiselev.GeometricOptimization
+
+#print axioms Kiselev.Simplex.simplexConstant_pos
+#print axioms Kiselev.Simplex.thirteen_beats_twelve
+#print axioms Kiselev.Simplex.thirteen_beats_fourteen
+#print axioms Kiselev.Simplex.original_twenty_ratio
+#print axioms Kiselev.Simplex.logConstant_strict_concave
+#print axioms Kiselev.Simplex.density_lt_thirteen
+#print axioms Kiselev.Simplex.density_eq_thirteen_iff
+#print axioms Kiselev.Simplex.root_le_beta
+#print axioms Kiselev.Simplex.root_eq_beta_iff
+#print axioms Kiselev.Simplex.beta_le_of_uniform_bound
+#print axioms Kiselev.Simplex.dimensionProduct_le_beta_pow
+#print axioms Kiselev.Simplex.dimensionProduct_eq_beta_pow_iff
+#print axioms Kiselev.Simplex.segment_merge_strict
+#print axioms Kiselev.Simplex.simplex_product_maximizer_balanced
+#print axioms Kiselev.Geometry.normalizedProjectionVolume_product_pos
+#print axioms Kiselev.Geometry.SimplexProduct.normalizedProjectionVolume_eq_product
+#print axioms Kiselev.Geometry.SimplexProduct.affine_image_normalizedProjectionVolume_eq_product
+#print axioms Kiselev.Geometry.SimplexProduct.normalizedProjectionVolume_le_beta_pow
+#print axioms Kiselev.Geometry.SimplexProduct.normalizedProjectionVolume_eq_beta_pow_iff
+#print axioms Kiselev.Geometry.segment_normalizedProjectionVolume
+#print axioms Kiselev.Geometry.standardSimplex_thirteen_attains_bound
+#print axioms Kiselev.Geometry.SimplexProduct.affine_image_normalizedProjectionVolume_le_beta_pow
+#print axioms Kiselev.Geometry.SimplexProduct.affine_image_normalizedProjectionVolume_eq_beta_pow_iff
+#print axioms Kiselev.Simplex.fourteen_residue_exchange
+#print axioms Kiselev.Simplex.twelve_residue_exchange
+#print axioms Kiselev.Simplex.residue_eight_comparison
+#print axioms Kiselev.Simplex.residue_nine_comparison
+#print axioms Kiselev.Simplex.fourteen_beats_twelve_root
+#print axioms Kiselev.Simplex.twenty_product_strict
