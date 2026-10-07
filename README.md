@@ -2,21 +2,33 @@
 
 **Project author: Daniil Kiselev.** Substantial AI assistance is disclosed in [AI-ASSISTANCE.md](AI-ASSISTANCE.md).
 
-For the simplex constant
+## What this means
 
-$$
-c_d=\frac{(d+1)d^d}{d!},\qquad \beta=c_{13}^{1/13},
-$$
+A **simplex** is a triangle or tetrahedron generalized to higher dimensions. The original paper builds products from 10-dimensional simplices. This note proves that **13-dimensional simplices uniquely give the best exponential growth rate per dimension** within products of simplices: about **2.8099647**.
 
-the Lean proofs establish that $c_d^{1/d}\le\beta$ for every positive integer $d$, with equality exactly at $d=13$. Thus $\beta$ is the smallest positive constant satisfying $c_d\le\beta^d$ in every positive dimension.
+This identifies the optimal building-block dimension for a precise uniform bound and supplies reusable, machine-checked proofs. It does not determine the exact best product in every fixed total dimension or the best shape among all convex bodies.
 
-Using the previously established simplex formula, Cartesian-product identity, and affine invariance, this gives the sharp bound
+No direct real-world application has been demonstrated. This work does not establish improvements in AI, imaging, or engineering.
 
-$$
-\frac{\operatorname{vol}_n(\Pi K)}{\operatorname{vol}_n(K)^{n-1}}\le\beta^n
-$$
+## Precise statement
 
-for finite nonempty products of full-dimensional, positive-dimensional simplices and their invertible affine images. Equality holds exactly when all simplex factor dimensions are 13. The statement does not optimize over all convex bodies.
+Define the simplex constant and the optimal rate by
+
+```math
+c_d=\frac{(d+1)d^d}{d!},\qquad \beta=c_{13}^{1/13}\approx 2.8099647.
+```
+
+The Lean proofs establish that $c_d^{1/d}\le\beta$ for every positive integer $d$, with equality exactly at $d=13$. Thus $\beta$ is the smallest positive constant satisfying $c_d\le\beta^d$ in every positive dimension.
+
+Using the previously established simplex formula, Cartesian-product identity, and affine invariance, this gives the sharp bound for finite nonempty products of full-dimensional, positive-dimensional simplices and their invertible affine images:
+
+```math
+R_n(K)=\frac{V_n(\Pi K)}{V_n(K)^{n-1}}\le\beta^n.
+```
+
+Here $V_n$ denotes $n$-dimensional volume, and $\Pi K$ is the projection body of $K$.
+
+Equality holds exactly when all simplex factor dimensions are 13. The statement does not optimize over all convex bodies.
 
 The contribution is the **sharp scalar optimization and its resulting sharp simplex-product rate and equality case**, an elementary optimization/addendum. The scalar formula, product geometry, affine invariance, and an exponential-growth construction using dimension-10 blocks are already in OpenAI's cited work. They are not claimed as discoveries of this project. We did not locate this precise optimization in the sources reviewed; no claim of exhaustive priority verification is made. The bounded prior-work record and access gaps are in [docs/PRIOR-WORK.md](docs/PRIOR-WORK.md). Formal verification alone cannot establish novelty or priority.
 

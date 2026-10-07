@@ -4,32 +4,32 @@
 
 Let
 
-$$
+```math
 c_d=\frac{(d+1)d^d}{d!}\quad(d\in\mathbb N,\ d\ge1),
 \qquad \beta=c_{13}^{1/13}.
-$$
+```
 
 **Theorem 1.** For every positive integer $d$,
 
-$$
+```math
 c_d^{1/d}\le\beta,
 \qquad c_d^{1/d}=\beta\ \Longleftrightarrow\ d=13.
-$$
+```
 
 Consequently, for every finite list of positive integers $d_1,\ldots,d_k$, with $n=\sum_i d_i$,
 
-$$
+```math
 \prod_i c_{d_i}\le\beta^n,
 \qquad \prod_i c_{d_i}=\beta^n\ \Longleftrightarrow\ (\forall i,\ d_i=13).
-$$
+```
 
 The empty list is permitted in the numerical statement, with product 1 and total 0.
 
-**Geometric corollary.** Let $K$ be a finite nonempty Cartesian product of full-dimensional simplices of positive dimensions $d_i$, or an invertible affine image of such a product. Define the projection body through its support inequalities using orthogonal projection volumes, and set
+**Geometric corollary.** Let $K$ be a finite nonempty Cartesian product of full-dimensional simplices of positive dimensions $d_i$, or an invertible affine image of such a product. Define the projection body through its support inequalities using orthogonal projection volumes. Write $V_n$ for $n$-dimensional volume and set
 
-$$
-R_n(K)=\frac{\operatorname{vol}_n(\Pi K)}{\operatorname{vol}_n(K)^{n-1}}.
-$$
+```math
+R_n(K)=\frac{V_n(\Pi K)}{V_n(K)^{n-1}}.
+```
 
 Then $R_n(K)=\prod_i c_{d_i}\le\beta^n$, with equality exactly when every factor dimension is 13. A 13-dimensional standard simplex attains $\beta^{13}$. These statements concern this specified class of simplex products. They do not assert an optimum over all convex bodies.
 
@@ -41,53 +41,53 @@ The scalar formula, multiplicativity, affine invariance, and exponential growth 
 
 Write $a_d=\log c_d$ and define, for $x>0$,
 
-$$
+```math
 g(x)=\log(x+2)+(x-1)\log(x+1)-x\log x.
-$$
+```
 
 The factorial recurrence gives $a_{d+1}-a_d=g(d)$. Differentiation yields
 
-$$
+```math
 g'(x)=\log\frac{x+1}{x}-\frac{x+3}{(x+1)(x+2)}.
-$$
+```
 
 For $y>1$,
 
-$$
+```math
 \log y<\frac{y-y^{-1}}2.
-$$
+```
 
 To prove this inequality, the difference $(y-y^{-1})/2-\log y$ vanishes at 1 and has derivative $(y-1)^2/(2y^2)>0$ for $y>1$. Substituting $y=(x+1)/x$ gives, for $x\ge2$,
 
-$$
+```math
 \log\frac{x+1}{x}
  <\frac{2x+1}{2x(x+1)}
  \le\frac{x+3}{(x+1)(x+2)}.
-$$
+```
 
 Thus $g$ is strictly decreasing on $[2,\infty)$. Now put
 
-$$
+```math
 H_d=d a_{d+1}-(d+1)a_d.
-$$
+```
 
 The exact identity
 
-$$
+```math
 H_{d+1}-H_d=(d+1)(g(d+1)-g(d))
-$$
+```
 
 shows that $H_d$ is strictly decreasing for $d\ge2$. The initial values satisfy $H_1=H_2=\log(3/2)>0$. The two exact rational comparisons
 
-$$
+```math
 c_{12}^{13}<c_{13}^{12},\qquad c_{14}^{13}<c_{13}^{14}
-$$
+```
 
 give $H_{12}>0$ and $H_{13}<0$. Hence $H_d>0$ for $1\le d<13$, and $H_d<0$ for $d\ge13$. Since
 
-$$
+```math
 \frac{a_{d+1}}{d+1}-\frac{a_d}{d}=\frac{H_d}{d(d+1)},
-$$
+```
 
 the logarithmic density increases strictly to dimension 13 and decreases strictly thereafter. Exponentiation proves Theorem 1. Multiplying the inequalities $c_d\le\beta^d$ proves the product bound; positivity makes it strict if any factor has dimension other than 13. This is an infinite proof, not a bounded numerical scan.
 
