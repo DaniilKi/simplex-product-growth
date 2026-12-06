@@ -14,8 +14,9 @@ September 24, 2026. The original manuscript citation is in UPSTREAM-CITATION.bib
 The scalar simplex formula, product geometry, affine invariance, and previously
 known dimension-10 block construction are credited to that work and its sources.
 
-The addition is sharp scalar optimization at dimension 13 and its resulting
-simplex-product rate and equality case. The Kiselev Lean namespace is preserved
+The sharp scalar optimization at dimension 13 and the resulting rate and
+equality case are due to Y. Zhang (7 October 2026), before this repository.
+The additions here are Lean formalisations and the stability bound (Theorem 3). The Kiselev Lean namespace is preserved
 only as a code identifier. No exhaustive priority verification is claimed.
 
 The upstream namespace OAI.Paper092 is retained verbatim. It is not the current

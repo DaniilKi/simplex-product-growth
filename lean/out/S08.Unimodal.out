@@ -1,0 +1,4 @@
+leanrun: slot slot2, free 14 GB, compiling S08/Unimodal.lean
+'S08.U1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S08.U2' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

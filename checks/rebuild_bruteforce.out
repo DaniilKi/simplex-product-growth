@@ -1,0 +1,5 @@
+NMAX = 62  kappa(double) = 1.0634567043323733e-06
+equality cases (n, P) found: [(59, [(15, 3), (14, 1)])]
+smallest slack over n<=NMAX: 59 -7.105427357601002e-15 [(15, 3), (14, 1)]
+flagged near-ties re-checked exactly: 1
+PASS

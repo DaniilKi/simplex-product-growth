@@ -1,0 +1,11 @@
+S1 closed form ok
+S2 strict decrease d>=2 ok
+S2 r(d) > 5/2 ok
+S3 merging ok
+S4 balancing (b>=3) ok
+S4 tie (3,1) ok
+S5 sign pattern ok
+S5 monotone slopes ok
+S6 unimodal, peak at floor/ceil, n<=400 ok
+S7 all partitions n<=45 ok
+PASS

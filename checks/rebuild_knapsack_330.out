@@ -1,0 +1,17 @@
+NMAX = 330 kappa = 1.0634567043323733e-06
+smallest sharp constants: [(59, 1.0634583991904126e-06), (72, 9.060372755936243e-06), (99, 9.277919786176181e-06), (164, 9.27922921051151e-06), (151, 9.279229210539902e-06), (125, 9.279229210596685e-06)]
+n=59: [11, 12, 12, 12, 12] 1.0634583991904126e-06 [(14, 1), (15, 3)]
+s= 0 n>=100 sharp constants over n<=330: [5.538736e-05, 7.123247e-05, 8.553672e-05] (first n with the minimum: 182)
+s= 1 n>=100 sharp constants over n<=330: [5.538736e-05, 7.123247e-05, 8.553672e-05] (first n with the minimum: 196)
+s= 2 n>=100 sharp constants over n<=330: [5.538736e-05, 6.992099e-05] (first n with the minimum: 210)
+s= 3 n>=100 sharp constants over n<=330: [5.538736e-05, 6.992099e-05] (first n with the minimum: 224)
+s= 4 n>=100 sharp constants over n<=330: [5.538736e-05, 6.992099e-05] (first n with the minimum: 238)
+s= 5 n>=100 sharp constants over n<=330: [5.538736e-05, 6.992099e-05] (first n with the minimum: 252)
+s= 6 n>=100 sharp constants over n<=330: [5.538736e-05, 6.532361e-05] (first n with the minimum: 266)
+s= 7 n>=100 sharp constants over n<=330: [3.329825e-05] (first n with the minimum: 111)
+s= 8 n>=100 sharp constants over n<=330: [9.27923e-06] (first n with the minimum: 112)
+s= 9 n>=100 sharp constants over n<=330: [9.40223e-06, 2.780946e-05, 5.100256e-05] (first n with the minimum: 126)
+s=10 n>=100 sharp constants over n<=330: [2.43474e-05, 4.22553e-05, 6.424747e-05, 8.553672e-05] (first n with the minimum: 140)
+s=11 n>=100 sharp constants over n<=330: [3.657526e-05, 5.383247e-05, 7.459505e-05, 8.553672e-05] (first n with the minimum: 154)
+s=12 n>=100 sharp constants over n<=330: [4.676515e-05, 6.331828e-05, 8.290226e-05, 8.553672e-05] (first n with the minimum: 168)
+PASS

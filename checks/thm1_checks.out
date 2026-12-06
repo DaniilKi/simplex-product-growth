@@ -1,0 +1,7 @@
+c14^12>c12^14 True
+c12^15>c15^12 True
+c14^156>c12^91 c13^84 True
+c12^13<c13^12 True
+c14^13<c13^14 True
+DMAX = 400 violations: []
+PASS

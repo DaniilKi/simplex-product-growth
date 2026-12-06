@@ -9,7 +9,7 @@ version: 0.1.0
 date-released: 2026-10-07
 repository-code: "https://github.com/DaniilKi/simplex-product-growth"
 license: Apache-2.0
-abstract: "Lean-checked dimension-13 rate bound for products of simplices (first published as Zenodo doi:10.5281/zenodo.23227126, 7 October 2026; independently proved later by A. R. Towell, doi:10.5281/zenodo.23633115, who also classified the fixed-dimension optimizer), plus a sharp fixed-dimension stability bound; developed with substantial AI assistance."
+abstract: "Lean formalisations for products of simplices: the dimension-13 rate bound and a sharp fixed-dimension stability bound relative to the optimizer. The rate and the fixed-dimension optimizer are due to Y. Zhang (GitHub mxym/math, release of 7 October 2026, Zenodo 10.5281/zenodo.23248296) and were proved independently later by A. R. Towell (doi:10.5281/zenodo.23633115). The earlier Zenodo record of this repository, doi:10.5281/zenodo.23227126 (7 October 2026), claimed the rate first; that claim is superseded. Developed with substantial AI assistance."
 identifiers:
   - type: doi
     value: 10.5281/zenodo.23227126

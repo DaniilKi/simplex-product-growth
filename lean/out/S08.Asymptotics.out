@@ -1,0 +1,13 @@
+leanrun: slot slot1, free 16 GB, compiling S08/Asymptotics.lean
+S08/Asymptotics.lean:20:24: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'S08.Ogen_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S08.V_Ogen_pow13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S08.rho_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S08.rho_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S08.ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

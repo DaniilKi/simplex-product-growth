@@ -1,0 +1,3 @@
+leanrun: slot slot1, free 14 GB, compiling S08/FinTabs.lean
+'S08.tabFor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

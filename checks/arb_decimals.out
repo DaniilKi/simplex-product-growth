@@ -1,0 +1,22 @@
+kappa                        computed 1.063456704009135873896138e-6  printed 0.00000106345670400913587  ok
+gamma = gamma_14             computed 5.538736363981850118214871e-5  printed 0.0000553873636  ok
+gamma_12                     computed 0.0001207109716554714805163895  printed 0.000120710972  ok
+gamma_14 < gamma_12 : True ; gamma_12 > 2 gamma_14 : True
+case (c) a=1                 computed 4.676515137871339543097803e-5  printed 0.000046765  ok
+case (c) a=2                 computed 3.657526416104372499777632e-5  printed 0.000036575  ok
+case (c) a=3                 computed 2.434739949984012047793427e-5  printed 0.000024347  ok
+case (c) a=4                 computed 9.402231580591270509238436e-6  printed 0.0000094022  ok
+kappa_s 0-6                  computed 5.538736363981850118214871e-5  printed 0.0000553873636  ok
+kappa_s 7                    computed 3.329824818869115797274967e-5  printed 0.0000332982482  ok
+kappa_s 8                    computed 9.279228318469791951631362e-6  printed 0.0000092792283  ok
+kappa_s 9                    computed 9.402231580591270509238436e-6  printed 0.0000094022316  ok
+kappa_s 10                   computed 2.434739949984012047793427e-5  printed 0.0000243473995  ok
+kappa_s 11                   computed 3.657526416104372499777632e-5  printed 0.0000365752642  ok
+kappa_s 12                   computed 4.676515137871339543097803e-5  printed 0.0000467651514  ok
+min kappa_s / kappa = [8.72553464893 +/- 1.12e-12] (paper: at least 8.7)
+V(P)/M_59                    computed 0.9999372580228236439529048  printed 0.99993725802  ok
+case (d): number of (A,F) in family, counted once per residue s: 82
+case (d): number of distinct (A,F): 44
+case (d) min                 computed 9.279228318469791951631362e-6  printed 0.0000092792283  ok
+  attained at A = {14: 8}
+PASS

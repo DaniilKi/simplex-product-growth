@@ -1,0 +1,59 @@
+leanrun: slot slot1, free 15 GB, compiling S08/Big.lean
+S08/Big.lean:35:74: warning: This simp argument is unused:
+  hbc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Multiset.count_replicate, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+S08/Big.lean:36:79: warning: This simp argument is unused:
+  hcb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Multiset.count_replicate, hbc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+S08/Big.lean:44:48: warning: This simp argument is unused:
+  hbc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Multiset.count_replicate, hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+S08/Big.lean:46:55: warning: This simp argument is unused:
+  hcb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Multiset.count_replicate, hbc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+S08/Big.lean:48:51: warning: This simp argument is unused:
+  hxb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Multiset.count_replicate, hxc, Ne.symm hxb, Ne.symm hxc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+S08/Big.lean:48:56: warning: This simp argument is unused:
+  hxc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Multiset.count_replicate, hxb, Ne.symm hxb, Ne.symm hxc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+S08/Big.lean:51:49: warning: This simp argument is unused:
+  hxb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Multiset.count_replicate, hxc, Ne.symm hxb, Ne.symm hxc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+S08/Big.lean:51:54: warning: This simp argument is unused:
+  hxc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Multiset.count_replicate, hxb, Ne.symm hxb, Ne.symm hxc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'S08.big_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

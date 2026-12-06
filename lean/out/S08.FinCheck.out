@@ -1,0 +1,4 @@
+leanrun: slot slot2, free 15 GB, compiling S08/FinCheck.lean
+'S08.fin_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S08.Ofin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0

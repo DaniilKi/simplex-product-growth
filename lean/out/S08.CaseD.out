@@ -1,0 +1,5 @@
+leanrun: slot slot1, free 14 GB, compiling S08/CaseD.lean
+'S08.caseD1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S08.caseD2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'S08.caseD3' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanrun: exit 0
