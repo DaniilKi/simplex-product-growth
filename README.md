@@ -1,5 +1,8 @@
 # The optimal exponential rate for products of simplices
 
+[Fixed-dimension optimizer and sharp stability penalty](docs/fixed-dimension.md). This exposition credits Alexander Richard Towell for the prior fixed-dimension theorem and includes an exact checker.
+
+
 **Project author: Daniil Kiselev.** Substantial AI assistance is disclosed in [AI-ASSISTANCE.md](AI-ASSISTANCE.md).
 
 ## What this means
