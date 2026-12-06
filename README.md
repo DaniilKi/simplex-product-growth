@@ -1,6 +1,8 @@
 # The optimal exponential rate for products of simplices
 
-[Fixed-dimension optimizer and sharp stability penalty](docs/fixed-dimension.md). This exposition credits Alexander Richard Towell for the prior fixed-dimension theorem and includes an exact checker.
+**Contents.** (1) The rate note: 13-dimensional simplices give the best exponential rate in products of simplices (Lean-checked). (2) [Fixed-dimension exposition](docs/fixed-dimension.md): the optimal product in every fixed dimension, which is the theorem of Alexander Richard Towell. (3) A sharp fixed-dimension **stability bound** (new in the December 2026 revision, exact computation and hand proof, not in Lean): [paper, Section 3](docs/PUBLICATION.md) ([PDF](docs/PUBLICATION.pdf)); checkers in [scripts/](scripts/).
+
+**Prior work, in one paragraph.** OpenAI's manuscript (September 2026) supplies the formula, product rule and the dimension-10 construction. Towell (Zenodo [10.5281/zenodo.23633115](https://doi.org/10.5281/zenodo.23633115), 25 October 2026, and later versions [10.5281/zenodo.23647750](https://doi.org/10.5281/zenodo.23647750)) proved the same sharp rate and, in addition, the unique optimal product in every fixed dimension. This repository's rate note carries a git date of 7 October 2026, but we make no claim to have discovered the optimum first; see [docs/PRIOR-WORK.md](docs/PRIOR-WORK.md).
 
 
 **Project author: Daniil Kiselev.** Substantial AI assistance is disclosed in [AI-ASSISTANCE.md](AI-ASSISTANCE.md).
@@ -9,7 +11,7 @@
 
 A **simplex** is a triangle or tetrahedron generalized to higher dimensions. The original paper builds products from 10-dimensional simplices. This note proves that **13-dimensional simplices uniquely give the best exponential growth rate per dimension** within products of simplices: about **2.8099647**.
 
-This identifies the optimal building-block dimension for a precise uniform bound and supplies reusable, machine-checked proofs. It does not determine the exact best product in every fixed total dimension or the best shape among all convex bodies.
+This identifies the optimal building-block dimension for a precise uniform bound and supplies reusable, machine-checked proofs. The rate note does not itself determine the best product in a fixed dimension (that is Towell's theorem, restated in the fixed-dimension exposition) or the best shape among all convex bodies.
 
 No direct real-world application has been demonstrated. This work does not establish improvements in AI, imaging, or engineering.
 
@@ -33,9 +35,9 @@ Here $V_n$ denotes $n$-dimensional volume, and $\Pi K$ is the projection body of
 
 Equality holds exactly when all simplex factor dimensions are 13. The statement does not optimize over all convex bodies.
 
-The contribution is the **sharp scalar optimization and its resulting sharp simplex-product rate and equality case**, an elementary optimization/addendum. The scalar formula, product geometry, affine invariance, and an exponential-growth construction using dimension-10 blocks are already in OpenAI's cited work. They are not claimed as discoveries of this project. We did not locate this precise optimization in the sources reviewed; no claim of exhaustive priority verification is made. The bounded prior-work record and access gaps are in [docs/PRIOR-WORK.md](docs/PRIOR-WORK.md). Formal verification alone cannot establish novelty or priority.
+The scalar optimization and the resulting rate and equality case are an elementary result that **Towell also proved** (see above), and no first-discovery claim is made. The scalar formula, product geometry, affine invariance, and the exponential-growth construction using dimension-10 blocks are in OpenAI's cited work and are not ours. What is ours is the Lean formalisation of the rate theorem and, in the revision, the stability bound: for every n and every product P, log(M_n/V(P)) >= kappa D, with kappa = (1/59) log(c11 c12^4/(c14 c15^3)) = 1.0634567040e-6, sharp at dimension 59, where D is the unmatched dimension left after cancelling factors shared with the optimum. We have not found this statement in the literature we searched (weak evidence only; no priority claim). The bounded prior-work record and access gaps are in [docs/PRIOR-WORK.md](docs/PRIOR-WORK.md). Formal verification alone cannot establish novelty or priority.
 
-Read the [mathematical note](docs/PUBLICATION.md) for the infinite proof, exact hypotheses, and further checked balancing and segment-absorption lemmas. The note does not claim an eventual residue classification or a secondary algebra extension.
+Read the [mathematical note](docs/PUBLICATION.md) for the infinite proof, exact hypotheses, and further checked balancing and segment-absorption lemmas. The note restates (and credits to Towell) the eventual residue classification of the fixed-dimension optimizer, and proves the stability bound; it claims no algebra extension. The checkers in `scripts/` need Python 3 with `mpmath` (`python scripts/check_stability.py` prints PASS).
 
 ## Verification and reproduction
 
@@ -50,6 +52,8 @@ Follow [BUILD.md](BUILD.md) to verify source hashes, fetch the pinned dependency
 `Kiselev` is an internal Lean code identifier retained to preserve the audited source bytes. It is not a proposed mathematical name.
 
 ## Attribution and license
+
+Prior fixed-dimension and rate work: A. R. Towell, Zenodo records [10.5281/zenodo.23633115](https://doi.org/10.5281/zenodo.23633115), [10.5281/zenodo.23639110](https://doi.org/10.5281/zenodo.23639110), [10.5281/zenodo.23647750](https://doi.org/10.5281/zenodo.23647750), [10.5281/zenodo.23627947](https://doi.org/10.5281/zenodo.23627947).
 
 Base manuscript: OpenAI, *A product counterexample to the simplex maximum for projection-body volume*, September 24, 2026. [Pinned manuscript](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-product-counterexample-to-the-simplex-maximum-for-projection-body-volume-September-24-2026/paper.pdf), [pinned citation instructions](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-product-counterexample-to-the-simplex-maximum-for-projection-body-volume-September-24-2026/README.md).
 

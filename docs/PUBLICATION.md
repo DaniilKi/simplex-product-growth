@@ -1,122 +1,126 @@
-# The optimal exponential rate for products of simplices
+# Products of simplices: the exponential rate and a sharp fixed-dimension stability bound
 
-**Author: Daniil Kiselev. Lean-verified research note.** The theorem and geometric-corollary statements below passed the recorded serial Lean checks and standard-axiom audit. The contribution is an elementary sharp scalar optimization and addendum to the cited work; compiler acceptance does not establish priority. See PRIOR-WORK.md for the bounded prior-art review.
+**Daniil Kiselev** · 6 December 2026 (revision of the note of 7 October 2026)
 
-Let
+## Abstract
 
-```math
-c_d=\frac{(d+1)d^d}{d!}\quad(d\in\mathbb N,\ d\ge1),
-\qquad \beta=c_{13}^{1/13}.
-```
+Let $c_d=(d+1)d^d/d!$. By the OpenAI manuscript cited below, the normalized projection-body volume of a product of simplices of dimensions $d_1,\dots,d_k$ is $\prod_i c_{d_i}$. We record three statements about the numbers $\prod c_{d_i}$. (1) The integer maximum of $c_d^{1/d}$ is attained only at $d=13$, so $\prod c_{d_i}\le\beta^{n}$ with $\beta=c_{13}^{1/13}\approx 2.8099647$ and $n=\sum d_i$ (Lean-checked). (2) For every fixed total dimension $n$ the unique optimal list of dimensions is known; this is due to A. R. Towell, and we only restate it. (3) A stability bound: if $O_n$ is the optimal list and $P$ is any list of total dimension $n$, then $\log(V(O_n)/V(P))\ge\kappa D$, where $D$ is the total dimension of the factors not shared by $P$ and $O_n$, and $\kappa=\tfrac1{59}\log\bigl(c_{11}c_{12}^4/(c_{14}c_{15}^3)\bigr)=1.06345670400913587\ldots\times10^{-6}$. The constant is sharp, with equality at $n=59$. Statement (3) is the only new content of this revision; it is proved by hand together with exact rational and interval computations, not in Lean.
 
-**Theorem 1.** For every positive integer $d$,
+## 0. Prior work and what is ours
 
-```math
-c_d^{1/d}\le\beta,
-\qquad c_d^{1/d}=\beta\ \Longleftrightarrow\ d=13.
-```
+This section is precise on purpose; please read it before the mathematics.
 
-Consequently, for every finite list of positive integers $d_1,\ldots,d_k$, with $n=\sum_i d_i$,
+* **OpenAI** (*A product counterexample to the simplex maximum for projection-body volume*, 24 September 2026, [pinned manuscript](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-product-counterexample-to-the-simplex-maximum-for-projection-body-volume-September-24-2026/paper.pdf)) supplies the scalar formula $c_d$, the Cartesian-product rule, affine invariance, and the exponential-growth construction with dimension-10 blocks (a product of two 10-dimensional simplices beats the 20-dimensional simplex). None of this is ours.
+* **A. R. Towell** (Zenodo) proved, for products of simplices, the sharp exponential rate $c_{13}^{1/13}$, with $M_n\le c_{13}^{n/13}$ and equality exactly when $13\mid n$ ([record 10.5281/zenodo.23633115](https://doi.org/10.5281/zenodo.23633115), version 1.1.0, dated 25 October 2026, with GitHub disclosures on 24 and 25 October 2026). Later versions of his archive ([10.5281/zenodo.23639110](https://doi.org/10.5281/zenodo.23639110) and v1.3.0, [10.5281/zenodo.23647750](https://doi.org/10.5281/zenodo.23647750)) classify the unique optimal partition in **every** fixed dimension: a finite table through $n=99$, and for $n=13q+s\ge100$ the explicit residue rule restated in Section 3, with minimal uniform cutoff 100; the earlier record [10.5281/zenodo.23627947](https://doi.org/10.5281/zenodo.23627947) treats dimensions 2 to 40. This is a stronger fixed-dimension theorem than anything proved here, and it is his.
+* **Our contributions.** The rate theorem (Theorem 1, with a Lean 4 formalisation) was first committed to our public repository on 7 October 2026 (git timestamp). A commit date is not a priority certificate, Towell's result is at least as strong, and we make **no claim to have discovered the optimum first**. We learned of Towell's records in December 2026. What we regard as ours is: the Lean formalisation of Theorem 1 and its geometric corollary; an independent derivation of the fixed-dimension optimizer that falls out of Theorem 3 below; and Theorem 3 itself, the sharp stability constant. For Theorem 3 we have not found a statement of this kind in Towell's archive or in a bounded literature search; that is weak evidence, not a priority claim.
 
-```math
-\prod_i c_{d_i}\le\beta^n,
-\qquad \prod_i c_{d_i}=\beta^n\ \Longleftrightarrow\ (\forall i,\ d_i=13).
-```
+## 1. The rate
 
-The empty list is permitted in the numerical statement, with product 1 and total 0.
+Put $a_d=\log c_d$ and $\beta=c_{13}^{1/13}$.
 
-**Geometric corollary.** Let $K$ be a finite nonempty Cartesian product of full-dimensional simplices of positive dimensions $d_i$, or an invertible affine image of such a product. Define the projection body through its support inequalities using orthogonal projection volumes. Write $V_n$ for $n$-dimensional volume and set
+**Theorem 1.** For every integer $d\ge1$, $c_d^{1/d}\le\beta$, with equality iff $d=13$. Hence for every finite list $d_1,\dots,d_k$ of positive integers with $n=\sum d_i$, $\prod_i c_{d_i}\le\beta^n$, with equality iff all $d_i=13$.
 
-```math
-R_n(K)=\frac{V_n(\Pi K)}{V_n(K)^{n-1}}.
-```
-
-Then $R_n(K)=\prod_i c_{d_i}\le\beta^n$, with equality exactly when every factor dimension is 13. A 13-dimensional standard simplex attains $\beta^{13}$. These statements concern this specified class of simplex products. They do not assert an optimum over all convex bodies.
-
-The scalar formula, multiplicativity, affine invariance, and exponential growth using dimension-10 blocks already occur in OpenAI's manuscript and are credited to that work and its sources. This note proves the unique maximizing integer dimension 13 and thereby determines the optimal uniform exponential envelope and its simplex-product equality case. It does not claim to introduce the product geometry.
-
-**Further checked numerical claim.** Among products with a fixed number of factors, a fixed total dimension, and every dimension at least 2, any maximizer has all factor dimensions differing by at most 1. Absorbing a segment factor into any positive-dimensional simplex strictly increases the product: $c_1c_d\lt c_{d+1}$ for $d\ge1$. Strict discrete concavity starts at dimension 2; indeed $c_1c_3=c_2^2$.
-
-## Proof of the integer maximum
-
-Write $a_d=\log c_d$ and define, for $x\gt 0$,
-
-```math
-g(x)=\log(x+2)+(x-1)\log(x+1)-x\log x.
-```
-
-The factorial recurrence gives $a_{d+1}-a_d=g(d)$. Differentiation yields
-
+*Proof.* Let $g(x)=\log(x+2)+(x-1)\log(x+1)-x\log x$. The factorial recurrence gives $a_{d+1}-a_d=g(d)$, and
 ```math
 g'(x)=\log\frac{x+1}{x}-\frac{x+3}{(x+1)(x+2)}.
 ```
-
-For $y\gt 1$,
-
+For $y\gt 1$, $\log y\lt \tfrac12(y-y^{-1})$ (the difference vanishes at $y=1$ and has derivative $(y-1)^2/(2y^2)\gt 0$). With $y=(x+1)/x$ and $x\ge2$,
 ```math
-\log y\lt \frac{y-y^{-1}}2.
+\log\frac{x+1}{x}\lt \frac{2x+1}{2x(x+1)}\le\frac{x+3}{(x+1)(x+2)},
 ```
-
-To prove this inequality, the difference $(y-y^{-1})/2-\log y$ vanishes at 1 and has derivative $(y-1)^2/(2y^2)\gt 0$ for $y\gt 1$. Substituting $y=(x+1)/x$ gives, for $x\ge2$,
-
-```math
-\log\frac{x+1}{x}
- \lt \frac{2x+1}{2x(x+1)}
- \le\frac{x+3}{(x+1)(x+2)}.
-```
-
-Thus $g$ is strictly decreasing on $[2,\infty)$. Now put
-
-```math
-H_d=d a_{d+1}-(d+1)a_d.
-```
-
-The exact identity
-
-```math
-H_{d+1}-H_d=(d+1)(g(d+1)-g(d))
-```
-
-shows that $H_d$ is strictly decreasing for $d\ge2$. The initial values satisfy $H_1=H_2=\log(3/2)\gt 0$. The two exact rational comparisons
-
+so $g$ is strictly decreasing on $[2,\infty)$. Put $H_d=da_{d+1}-(d+1)a_d$. Then $H_{d+1}-H_d=(d+1)(g(d+1)-g(d))$, so $H_d$ strictly decreases for $d\ge2$. Direct evaluation gives $H_1=H_2=\log(3/2)\gt 0$, and the two exact rational comparisons
 ```math
 c_{12}^{13}\lt c_{13}^{12},\qquad c_{14}^{13}\lt c_{13}^{14}
 ```
+give $H_{12}\gt 0\gt H_{13}$. Hence $H_d\gt 0$ for $d\lt 13$ and $H_d\lt 0$ for $d\ge13$. Since $a_{d+1}/(d+1)-a_d/d=H_d/(d(d+1))$, the sequence $a_d/d$ increases strictly up to $d=13$ and decreases strictly afterwards. Exponentiating gives the first claim; multiplying $c_d\le\beta^d$ over the list gives the second, and positivity makes it strict unless every $d_i=13$. $\square$
 
-give $H_{12}\gt 0$ and $H_{13}\lt 0$. Hence $H_d\gt 0$ for $1\le d\lt 13$, and $H_d\lt 0$ for $d\ge13$. Since
+**Geometric corollary** (formalised in Lean). Let $K$ be a finite Cartesian product of full-dimensional simplices of positive dimensions $d_i$, or an invertible affine image of one. With $\Pi K$ the projection body and $V_n$ volume in $\mathbb R^n$, $R_n(K)=V_n(\Pi K)/V_n(K)^{n-1}=\prod c_{d_i}\le\beta^n$, with equality exactly when all factors have dimension 13. This concerns this class only, not all convex bodies.
+
+**Further checked statements.** Among lists with fixed length, fixed sum and all entries $\ge2$, a maximizer has entries differing by at most 1 (strict discrete concavity of $a_d$ for $d\ge2$, from $g(d+1)\lt g(d)$). A segment is absorbed: $c_1c_d\lt c_{d+1}$ for $d\ge1$.
+
+## 2. Consequences for the logarithmic profile
+
+Write $\rho_d=c_d^{1/d}$ and $\gamma_d=\log(\rho_{13}/\rho_d)\ge0$. By Theorem 1, $\gamma_d\gt 0$ for $d\ne13$, $\gamma_d$ strictly decreases on $1\le d\le13$ and strictly increases on $d\ge13$. Three exact comparisons of rational numbers (checked in exact arithmetic by the script of Section 4) are used:
 
 ```math
-\frac{a_{d+1}}{d+1}-\frac{a_d}{d}=\frac{H_d}{d(d+1)},
+c_{14}^{12}\gt c_{12}^{14},\qquad c_{12}^{15}\gt c_{15}^{12},\qquad c_{14}^{156}\gt c_{12}^{91}c_{13}^{84}.
 ```
 
-the logarithmic density increases strictly to dimension 13 and decreases strictly thereafter. Exponentiation proves Theorem 1. Multiplying the inequalities $c_d\le\beta^d$ proves the product bound; positivity makes it strict if any factor has dimension other than 13. This is an infinite proof, not a bounded numerical scan.
+The first says $\gamma_{14}\lt \gamma_{12}$, the second $\gamma_{12}\lt \gamma_{15}$, and the third (exponents $156=2\cdot1092/14$, $91=1092/12$, $84=1092/13$) says $\gamma_{12}\gt 2\gamma_{14}$. Put $\gamma=\gamma_{14}$. With the monotonicity this gives:
 
-For balancing, $g(d+1)\lt g(d)$ establishes strict discrete concavity of $a_d$ for $d\ge2$. If $p\ge q+2$ and $q\ge2$, replacing $(p,q)$ with $(p-1,q+1)$ preserves total dimension and factor count and strictly increases the product. A maximizing list must therefore be balanced. The segment-merging inequality follows from the exact successor formula and Bernoulli's inequality.
+**Lemma 2.** (i) $\gamma_d\ge\gamma$ for every $d\ne13$. (ii) $\gamma_d\ge\gamma_{12}\gt 2\gamma$ for every $d\notin\{13,14\}$. Numerically $\gamma=5.53873636\ldots\times10^{-5}$ and $\gamma_{12}=1.20710972\ldots\times10^{-4}$.
 
-## Formal certificate and scope
+## 3. Fixed dimension: the optimizer (Towell) and the stability bound
 
-Lean 4.34.1 and mathlib commit `d13f23b723b8a846827a245b89c10fc7d3f11612` are pinned. The source theorem names are:
+For a list $P$ of positive integers with sum $n$ put $V(P)=\prod c_d$ over its entries, and $M_n=\max V(P)$. For $n=13q+s$, $0\le s\le12$, let
 
-| Statement | Lean declaration |
-|---|---|
-| Unique integer root maximum | `Kiselev.Simplex.root_le_beta`, `root_eq_beta_iff` |
-| Minimal positive uniform exponential constant | `Kiselev.Simplex.beta_le_of_uniform_bound` |
-| Product bound and equality | `Kiselev.Simplex.dimensionProduct_le_beta_pow`, `dimensionProduct_eq_beta_pow_iff` |
-| Balanced maximizing lists | `Kiselev.Simplex.simplex_product_maximizer_balanced` |
-| Strict segment absorption | `Kiselev.Simplex.segment_merge_strict` |
-| True geometric product identity | `Kiselev.Geometry.SimplexProduct.normalizedProjectionVolume_eq_product` |
-| Geometric bound and equality | `Kiselev.Geometry.SimplexProduct.normalizedProjectionVolume_le_beta_pow`, `normalizedProjectionVolume_eq_beta_pow_iff` |
-| Invertible affine invariance | `Kiselev.Geometry.SimplexProduct.affine_image_normalizedProjectionVolume_eq_product` |
-| Attainment | `Kiselev.Geometry.standardSimplex_thirteen_attains_bound` |
+* $O_n$ be the unique maximizing list when $2\le n\le99$ (computed by exact enumeration, below);
+* for $n\ge100$, $O_n$ consists of $s$ fourteens and $q-s$ thirteens if $s\le8$, and of $13-s$ twelves and $q+s-12$ thirteens if $s\ge9$.
 
-The accepted historical checks, exact source hashes, compilation receipts, and 29 root axiom reports are summarized in `../evidence/proof-audit.json`; source identity is recorded in `../provenance/source-hashes.json`. Readable compiler-printed theorem types and geometric definitions are in `../evidence/theorem-statements-utf8.txt`. The accepted proof dependencies are only `propext`, `Classical.choice`, and `Quot.sound`. Geometric definitions are independent volume/projection definitions; the geometric functional is not defined to equal the numerical product. Official compiled mathlib dependencies are trusted cache artifacts; mathlib was not rebuilt entirely from source, and separate independent kernel replay is not claimed. See `../BUILD.md` for reproduction instructions.
+**Towell's theorem** (records above): for parts $\ge2$ and all $n\ge2$, $O_n$ is the unique maximizer. Our Theorem 3 reproves this, for lists with arbitrary positive parts, as a by-product.
 
-This note does not classify exact fixed-dimension maxima, optimize over arbitrary convex bodies, or assert an eventual residue classification, Stirling asymptotics, rigidity, or an algebra extension. The unchanged audited `ExactCertificates.lean` contains separately checked arithmetic helper lemmas; those do not certify any broader classification.
+**Cancellation.** Given $P$ of total $n$, remove from both $P$ and $O_n$ their common entries with multiplicity. What remains of $O_n$ is a sub-multiset $A$; what remains of $P$ is $T$. They have equal sum $m=D(P)$, which equals $\tfrac12\sum_d d\,|p_d-o_d|$ for the multiplicities $p_d,o_d$, and no entry value occurs in both. Then $V(O_n)/V(P)=V(A)/V(T)$ and, because $T$ and $A$ have the same sum,
+```math
+\log\frac{V(O_n)}{V(P)}=\sum_{d\in T}d\gamma_d-\sum_{d\in A}d\gamma_d.\tag{1}
+```
 
-## Attribution, assistance, and priority
+**Theorem 3.** For every $n\ge2$ and every list $P$ of positive integers with sum $n$,
+```math
+\log\frac{V(O_n)}{V(P)}\ \ge\ \kappa\,D(P),\qquad\kappa=\frac1{59}\log\frac{c_{11}c_{12}^4}{c_{14}c_{15}^3}=1.06345670400913587\ldots\times10^{-6}.
+```
+In particular $O_n$ is the unique maximizer of $V$ for every $n\ge2$ (so $M_n=V(O_n)$). The constant is sharp: for $n=59$, $O_{59}=(11,12,12,12,12)$ and $P=(14,15,15,15)$ have $D=59$ and equality, and $V(P)/M_{59}=c_{14}c_{15}^3/(c_{11}c_{12}^4)=0.99993725802\ldots$. Consequently $V(P)\ge e^{-\varepsilon}M_n$ forces $D(P)\le\varepsilon/\kappa$.
 
-Base source: OpenAI, *A product counterexample to the simplex maximum for projection-body volume*, September 24, 2026. The exact manuscript BibTeX is preserved in `../UPSTREAM-CITATION.bib`; see its [pinned citation instructions](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-product-counterexample-to-the-simplex-maximum-for-projection-body-volume-September-24-2026/README.md). Sources and 35 unchanged Lean geometry dependencies are pinned to [OpenAI/math commit adc7f124](https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a); provenance records their original hashes. The pinned projection family is 088; the unchanged `OAI.Paper092` Lean namespace is independent of catalogue numbering. Original OpenAI results are not presented as the author's discovery.
+**Theorem 3′ (sharper constants for $n\ge100$).** For $n=13q+s\ge100$ the bound holds with $\kappa$ replaced by the constant $\kappa_s$ in the table, the logarithm of source over target divided by $D$ for the displayed exchange (superscripts are multiplicities). It is attained whenever $O_n$ contains the source, which for $s\le6$ needs $q-s\ge14$ and for $s\ge9$ needs $q+s-12\ge2s-12$, that is $q\ge s$; for other $n$ it is a valid bound, not attained.
 
-AI systems substantially assisted with candidate analysis, exposition, Lean proof construction, integration, and verification, including GPT-6.1 Sol lemma agents and an AI integrator. Daniil Kiselev directed the project and is the project author. See `../AI-ASSISTANCE.md`. The preserved `Kiselev` namespace is only a Lean code identifier. Compiler acceptance establishes the displayed formal consequences under the recorded definitions and assumptions, not novelty.
+| $s$ | exchange (source $\to$ target) | $D$ | $\kappa_s$ |
+|---|---|---:|---:|
+| 0–6 | $13^{14}\to14^{13}$ | 182 | 0.0000553873636 |
+| 7 | $14^{7}\to12^{6}13^{2}$ | 98 | 0.0000332982482 |
+| 8 | $14^{8}\to12^{5}13^{4}$ | 112 | 0.0000092792283 |
+| 9 | $12^{4}13^{6}\to14^{9}$ | 126 | 0.0000094022316 |
+| 10 | $12^{3}13^{8}\to14^{10}$ | 140 | 0.0000243473995 |
+| 11 | $12^{2}13^{10}\to14^{11}$ | 154 | 0.0000365752642 |
+| 12 | $12^{1}13^{12}\to14^{12}$ | 168 | 0.0000467651514 |
 
-The contribution is a modest optimization/addendum to the cited work. The stated bound is a uniform exponential envelope within simplex products, not a complete solution of the optimum in each fixed dimension. The bounded prior-art review is documented in PRIOR-WORK.md. No exhaustive priority verification is claimed.
+Every $\kappa_s$ exceeds $\kappa$ by a factor of at least $8.7$, so the global minimum is at $n=59$.
+
+### Proof of Theorem 3
+
+By (1) it suffices to show $\sum_Td\gamma_d-\sum_Ad\gamma_d\ge\kappa m$ for every $m\ge1$, every sub-multiset $A$ of $O_n$ of sum $m$, and every list $T$ of sum $m$ sharing no entry value with $A$. Strictness then gives uniqueness of $O_n$, since $P\ne O_n$ means $m\ge1$.
+
+**Case $2\le n\le99$ (finite, exact).** For each $n$ we compute $M_n$ and all maximizing lists by the recurrence $V^\ast(n)=\max_dc_dV^\ast(n-d)$ over all positive parts, in rational arithmetic, and find the maximizer unique. For each of the few sub-multisets $A$ of $O_n$ with support $F$, let $B_F(m)$ be the largest product of a list of sum $m$ with no entry in $F$ (zero if none), computed by $B_F(0)=1$, $B_F(m)=\max_{d\le m,\,d\notin F}c_dB_F(m-d)$. Every admissible $T$ has $V(T)\le B_F(m)$, so the claim becomes $(V(A)/B_F(m))^{59}\ge W^{m}$ with $W=c_{11}c_{12}^4/(c_{14}c_{15}^3)$, a comparison of integers. It holds for every $n\le99$ and every $A$, with equality exactly for $n=59$, $A=O_{59}$.
+
+**Case $n\ge100$.** Here $A$ consists of $u\le a$ copies of $b$ and $v\le h$ copies of 13, where $(b,a,h)=(14,s,q-s)$ or $(12,13-s,q+s-12)$; so $b\in\{12,14\}$, with $a\le8$ resp. $a\le4$. By (1) and $\gamma_{13}=0$ the loss is $\Lambda=\sum_Td\gamma_d-ub\gamma_b$, with $m=ub+13v$.
+
+*(a) $u=0$.* Then $v\ge1$ and $T$ has no 13, so Lemma 2(i) gives $\Lambda\ge\gamma m$.
+
+*(b) $b=14$, $u\ge1$, $v\ge1$.* $T$ has no 13 and no 14, so by Lemma 2(ii) $\Lambda\ge\gamma_{12}m-14u\gamma\gt 2\gamma m-\gamma m=\gamma m$, since $14u\lt m$.
+
+*(c) $b=12$, $u\ge1$, $v\ge v_0:=14-2a$.* $T$ has no 13, so $\Lambda\ge\gamma m-12u\gamma_{12}$. The ratio $12u/(12u+13v)$ increases in $u$ and decreases in $v$, so with $u\le a$, $v\ge v_0$ and $m_0=12a+13v_0=182-14a$,
+```math
+\Lambda/m\ \ge\ \gamma-\frac{12a\,\gamma_{12}}{182-14a}.
+```
+For $a=1,2,3,4$ this equals $4.6765\times10^{-5},\,3.6575\times10^{-5},\,2.4347\times10^{-5},\,9.4022\times10^{-6}$, the table entries for $s=12,11,10,9$ (interval arithmetic with 60 digits).
+
+*(d) The remaining cases are finite:* $v=0$ with $1\le u\le a$ ($T$ avoids $b$), and $b=12$ with $u\ge1$, $1\le v\lt 14-2a$ ($T$ avoids 12 and 13). They involve only $b\in\{12,14\}$, $u\le8$, $v\le11$, independent of $q$. We evaluate $B_F(m)$ exactly for each and compute $\log(V(A)/B_F(m))/m$ by interval arithmetic. The minimum over all of them is $9.2792283\times10^{-6}$, at $A=14^8$.
+
+Hence for $n\ge100$ one has $\Lambda/m\ge9.279\times10^{-6}\gt \kappa$ in all cases. Together with the finite case this proves the inequality for every $n\ge2$ and the uniqueness of $O_n$. Theorem 3′ is the minimum of (a)–(d) within each residue; the sharpness claims are the listed exchanges, which are legal rivals when $O_n$ contains the source, and the per-residue minima over all sub-multisets of the terminal lists were recomputed directly. Sharpness of $\kappa$ was shown at $n=59$. $\square$
+
+*Remark.* The case $n\ge100$ does not use Towell's theorem, and the finite case enumerates all lists. As a cross-check, an independent dynamic program maximizing $\log V(P)+0.9999\,\kappa D(P)$ over all lists found no violation for $2\le n\le130$.
+
+## 4. Verification
+
+* **Theorem 1 and the geometric corollary** carry Lean 4.34.1 proofs (mathlib pinned in `BUILD.md`) on top of unchanged OpenAI geometry files; see `formalization/` and `evidence/` in the repository. Declarations include `Kiselev.Simplex.root_le_beta`, `root_eq_beta_iff`, `dimensionProduct_le_beta_pow`, `normalizedProjectionVolume_le_beta_pow` and `standardSimplex_thirteen_attains_bound`. Axioms: `propext`, `Classical.choice`, `Quot.sound` only. Compiled mathlib is a trusted cache and a separate kernel replay is not claimed.
+* **Theorem 3 and 3′** are *not* formalised. `scripts/check_stability.py` uses rational arithmetic for every order comparison and 60-digit interval arithmetic for logarithms, and prints `PASS`; `scripts/residue_table.py` recomputes the table and runs the dynamic-programming cross-check; `scripts/check_simplex_fixed_dimension.py` checks the optimizer rule against a full recurrence through $n=210$. The first two were written for this revision independently of the earlier research script that first found the constant.
+
+## 5. Status and scope
+
+Theorem 1 is a hand proof with a Lean 4 formalisation. Theorem 3 and its refinement are hand proofs whose finite parts ($n\le99$ and the finite family in case (d)) are exact computations, with interval computations for the displayed decimals; none of this is formalised in Lean. The scope is lists of positive integers, that is products of full-dimensional simplices and their invertible affine images with every factor of positive dimension (a segment included, $c_1=2$), not general convex bodies. The geometric product rule, including the segment case, is imported from the OpenAI manuscript and its formalisation. The review so far is internal: the work was produced with AI research agents (OpenAI Codex and GPT agents for the original note and the first computation of the constant; Anthropic Claude for this revision, the independent rebuild and the check scripts), directed by the author, and no outside specialist has reviewed it. Prior work (OpenAI; Towell) overlaps with Theorem 1 and the optimizer; the author makes no priority claim for them.
+
+## References
+
+1. OpenAI, *A product counterexample to the simplex maximum for projection-body volume*, 24 September 2026, [github.com/openai/math](https://github.com/openai/math/tree/adc7f1241b42e322a6451854ab7e4b4c146bf78a), commit adc7f124.
+2. A. R. Towell, *Exact finite thresholds and sharp asymptotic growth for products of simplices*, Zenodo, 25 October 2026, [doi:10.5281/zenodo.23633115](https://doi.org/10.5281/zenodo.23633115).
+3. A. R. Towell, *Exact optimizers and sharp asymptotic growth for products of simplices*, Zenodo, [doi:10.5281/zenodo.23639110](https://doi.org/10.5281/zenodo.23639110); and *Exact simplex-product optimization with a kernel-checked capped recurrence*, v1.3.0, [doi:10.5281/zenodo.23647750](https://doi.org/10.5281/zenodo.23647750).
+4. A. R. Towell, *Exact finite threshold and optimal factor partitions for products of simplices*, Zenodo, [doi:10.5281/zenodo.23627947](https://doi.org/10.5281/zenodo.23627947).
+5. N. S. Brannen, *Volumes of projection bodies*, Mathematika 43 (1996), [doi:10.1112/S002557930001175X](https://doi.org/10.1112/S002557930001175X) (the simplex-maximum conjecture; abstract only seen).

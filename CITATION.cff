@@ -9,4 +9,4 @@ version: 0.1.0
 date-released: 2026-10-07
 repository-code: "https://github.com/DaniilKi/simplex-product-growth"
 license: Apache-2.0
-abstract: "Lean-checked sharp dimension-13 scalar optimization and resulting simplex-product rate bound; developed with substantial AI assistance. No exhaustive priority verification is claimed."
+abstract: "Lean-checked dimension-13 rate bound for products of simplices (also proved by A. R. Towell, doi:10.5281/zenodo.23633115, who also classified the fixed-dimension optimizer), plus a sharp fixed-dimension stability bound; developed with substantial AI assistance. No priority claim is made."
